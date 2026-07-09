@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #E2CAD8;
+    color: #0E1F2F;
+    line-height: 1.6;
+}
+
+header{
+    background-color: #0E1B48;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+}
+
+header h1{
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+nav{
+    margin-top: 20px;
+}
+
+nav a{
+    color: #E2CAD8;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: 600;
+}
+
+nav a:hover{
+    color: #87A7D0;
+}
+
+main{
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+section{
+    background-color: white;
+    margin-bottom: 30px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1)
+}
+
+p{
+    margin-bottom: 15px;
+}
+
+form{
+    margin-top: 20px;
+}
+
+label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+input,
+textarea{
+    width: 100%;
+    padding: 12px 25px;
+    margin-bottom: 20px;
+    border: 2px solid #87A7D0;
+    border-radius: 8px;
+    font-family:  'Poppins', sans-serif;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input:focus,
+textarea:focus{
+    outline: none;
+    border-color: #C18DB4;
+}
+
+button{
+    background-color: #C18DB4;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-family:  'Poppins', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    background-color: #0E1BA8;
+}
+
+ul,
+ol{
+    margin-left: 25px;
+    margin-top: 15px;
+}
+
+li{
+    margin-bottom: 15px;
+}
+
+section ul{
+   list-style: none;
+   padding: 0;
+}
+
+section ul li{
+     background-color: #F8F3F6;
+    padding: 25px;
+    border-left: 6px solid #C18DB4;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+section ul li:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.20);
+}
+
+section ol li{
+    margin-bottom: 10PX;
+}
+
+footer{
+    background-color: #0E1F2F;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+}
+
+footer p{
+    margin: 5px 0;
+}
+
+h2{
+    color: #0E1B48;
+    margin-bottom: 15px;
+    font-size: 32px;
+}
+
+h3{
+    color: #27425D;
+    margin-bottom: 10px;
+}
+
+i{
+    color: #C18DB4;
+    margin-right: 10PX;
+}
